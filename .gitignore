@@ -1,0 +1,13 @@
+# Local server / tooling
+node_modules/
+.serve/
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
